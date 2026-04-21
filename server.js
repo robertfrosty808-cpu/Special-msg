@@ -8,11 +8,11 @@ app.get("/api/message", (req, res) => {
     res.json({
         lines: [
             "Hey...",
-            "I know I’m not there with you today",
-            "But I made this just for you ❤️",
-            "Even miles apart...",
-            "You mean everything to me",
-            "Happy Birthday 🎉"
+            "Roses are red 
+             Violet are blue 
+             I don't know why 
+             But 
+             {just fuck you}"
         ]
     });
 });
