@@ -7,13 +7,12 @@ app.use(express.static(__dirname));
 app.get("/api/message", (req, res) => {
     res.json({
         lines: [
-            "Hey...",
-            "Roses are red 
-             Violet are blue 
-             I don't know why 
-             But 
-             {just fuck you}"
-        ]
+  `Hey...
+Roses are red
+Violets are blue
+I don't know why
+But fuck you `
+]
     });
 });
 
